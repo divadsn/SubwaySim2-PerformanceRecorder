@@ -1,0 +1,12 @@
+# Build outputs (cooked in the SDK; the pak is attached to releases)
+*.pak
+*.sha256
+*.uasset
+*.uexp
+*.zip
+Saved/
+Intermediate/
+Binaries/
+Content/
+sdk/
+.local/
